@@ -1,0 +1,93 @@
+1. Conduct Basic User Research
+Objective
+
+Understand what users need from the application.
+
+Methods Used
+a) Online Survey
+
+Questions asked:
+
+What problem should the app solve?
+Which features are most important?
+How often will users use the app?
+What difficulties do users face in similar apps?
+b) User Interviews
+
+Short interviews with 5–10 users to understand:
+
+Pain points
+User expectations
+Ease of navigation
+Preferred app features
+2. Define User Needs
+
+Example user needs:
+
+Simple and clean navigation
+Fast access to important features
+Easy login/signup process
+Minimal steps to complete tasks
+Mobile-friendly interface
+3. Create User Personas
+Persona 1 – Student User
+
+Name: Ravi Kumar
+Age: 20
+Occupation: Engineering Student
+
+Goals
+Quickly access app features
+Save time
+Easy learning experience
+Frustrations
+Complex menus
+Slow loading screens
+Too many unnecessary options
+Persona 2 – Working Professional
+
+Name: Sneha Reddy
+Age: 28
+Occupation: Software Employee
+
+Goals
+Efficient task completion
+Simple interface
+Quick notifications
+Frustrations
+Difficult navigation
+Confusing layouts
+4. Create User Flow
+Example User Flow
+Login Flow
+Open App
+Splash Screen
+Login / Signup
+Enter Credentials
+Home Screen
+Task Completion Flow
+Home Screen
+Select Feature
+Fill Required Information
+Submit
+Confirmation Screen
+5. Low-Fidelity Wireframes
+Main Screens to Design
+a) Splash Screen
+App logo
+App name
+Loading indicator
+b) Login Screen
+Email field
+Password field
+Login button
+Signup option
+c) Home Screen
+Navigation menu
+Search bar
+Main feature cards
+Bottom navigation
+d) Profile Screen
+User information
+Settings
+Logout button
